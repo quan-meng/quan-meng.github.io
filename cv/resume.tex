@@ -217,15 +217,16 @@
 \newlength{\rcollength}\setlength{\rcollength}{3 in}
 \vs
 \begin{tabular}[t]{@{}p{\textwidth-\rcollength}p{\rcollength}}
-\texttt{Address}: Garching, Munich, Germany & \\
+\texttt{Address}: Munich, Germany & \\
 {\faWechat} \texttt{Wechat}: nenhabkks   & {\faMousePointer} \texttt{Homepage:}\href{https://quan-meng.github.io}{https://quan-meng.github.io}\\
-{\large\faMobile} \texttt{Tel:} +49 17685971811     &  {\faEnvelopeO} \texttt{E-mail:}\href{mailto:mengquan@shanghaitech.edu.cn}{mengquan@shanghaitech.edu.cn}\\
+{\large\faMobile} \texttt{Tel:} +49 17685971811     &  {\faEnvelopeO} \texttt{E-mail:}\href{mailto:quan.meng@tum.de}{quan.meng@tum.de}\\
+{\faGithub} \texttt{GitHub:}\href{https://github.com/quan-meng}{https://github.com/quan-meng}   & {\faTwitter} \texttt{X:}\href{https://x.com/QTDSMQ}{https://x.com/QTDSMQ}\\
 \end{tabular}
 
 
 %% ========= Academic History ==============================
 \section{Academic History}
-\href{https://www.tum.de/en/}{\textbf{Technical University of Munich}} \hfill Fall 2022 - Now
+\href{https://www.tum.de/en/}{\textbf{Technical University of Munich}} \hfill Jan 2023 - Now
 \begin{outerlist}
 	\item PhD candidate in Computer Science and Engineering
 	\item Advisor: Prof. \href{https://www.3dunderstanding.org}{Angela Dai}
@@ -250,16 +251,36 @@
 \section{Publications}
 \vspace{-.25in}
 \begin{enumerate} 
+	\item {\bf Quan Meng}, Yujin Chen, Lei Li, Matthias Nie\ss{}ner, and Angela Dai \\
+	{\bf \href{https://quan-meng.github.io/projects/seen2scene/}{Seen2Scene: Completing Realistic 3D Scenes with Visibility-Guided Flow}} \\
+	\textit{Proceedings of the European Conference on Computer Vision (ECCV), 2026} \\
+	{\small [\href{https://quan-meng.github.io/projects/seen2scene/}{Project Page}] [\href{https://arxiv.org/abs/2603.28548}{Paper}] [\href{https://github.com/quan-meng/seen2scene}{Code}\,{\faStar}\,226]} \\
+	We present the first flow matching model trained directly on incomplete, real-world 3D scans. Our visibility-guided flow matching explicitly masks out unknown regions of a real scan, so the model learns from partial observations without requiring synthetic complete supervision. Scenes are represented as truncated signed distance fields in sparse grids and modeled with a sparse transformer, and generation can be conditioned on 3D layout boxes, text, or partial scans.
+
+	\item {\bf Quan Meng}, Lei Li, Matthias Nie\ss{}ner, and Angela Dai \\
+	{\bf \href{https://quan-meng.github.io/projects/lt3sd/}{LT3SD: Latent Trees for 3D Scene Diffusion}} \\
+	\textit{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025} \\
+	{\small [\href{https://quan-meng.github.io/projects/lt3sd/}{Project Page}] [\href{https://arxiv.org/abs/2409.08215}{Paper}] [\href{https://github.com/quan-meng/lt3sd}{Code}\,{\faStar}\,196] [\href{https://youtu.be/AJ5sG9VyjGA}{Video}]} \\
+	Diffusion models excel at 3D object generation but are limited in spatial extent and quality on 3D scenes. LT3SD introduces a latent tree representation that encodes lower-frequency geometry and higher-frequency detail in a coarse-to-fine hierarchy, and learns a diffusion process over scene patches in this latent space. This enables high-quality unconditional generation of arbitrarily large 3D scenes, synthesized patch-by-patch, as well as probabilistic completion of partial scene observations.
+
+	\item Alexey Bokhovkin, {\bf Quan Meng}, Shubham Tulsiani, and Angela Dai \\
+	{\bf \href{https://alexeybokhovkin.github.io/scenefactor/}{SceneFactor: Factored Latent 3D Diffusion for Controllable 3D Scene Generation}} \\
+	\textit{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025} \\
+	{\small [\href{https://alexeybokhovkin.github.io/scenefactor/}{Project Page}] [\href{https://arxiv.org/abs/2412.01801}{Paper}] [\href{https://github.com/alexeybokhovkin/SceneFactor}{Code}\,{\faStar}\,106]} \\
+	SceneFactor factorizes text-conditioned 3D scene generation into two stages: a diffusion model first generates a coarse semantic box layout from the text prompt, and a second model synthesizes detailed geometry from it. Because the intermediate layout is explicit, users can add, remove, resize, move, or replace objects and regenerate only the affected regions, giving intuitive editing while keeping the rest of the scene consistent.
+
 	\item {\bf Quan Meng}, Anpei Chen, Haimin Luo, Minye Wu, Hao Su, Lan Xu, Xuming He, and Jingyi Yu \\
-	{\bf GNeRF: GAN-Based Neural Radiance Field without Posed Camera} \\
+	{\bf \href{https://arxiv.org/abs/2103.15606}{GNeRF: GAN-Based Neural Radiance Field without Posed Camera}} \\
 	\textit{Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), 2021} \\
 	{\bf Oral Presentation: 3.4\%} \\
+	{\small [\href{https://arxiv.org/abs/2103.15606}{Paper}] [\href{https://github.com/quan-meng/gnerf}{Code}\,{\faStar}\,227]} \\
 	We introduce GNeRF, a method that can estimate neural radiance fields and camera poses jointly when the cameras are initialized at random poses in complex scenarios (outside-in scenes, even with less texture or intense noise). We achieve this by marrying Generative Adversarial Networks (GAN) with Neural Radiance Field.
 	
 	\item {\bf Quan Meng}, Jiakai Zhang, Qiang Hu, Xuming He, and Jingyi Yu \\
-	{\bf LGNN: A Context-Aware Line Segment Detector} \\
+	{\bf \href{https://arxiv.org/abs/2008.05892}{LGNN: A Context-Aware Line Segment Detector}} \\
 	\textit{Proceedings of the 28th ACM International Conference on Multimedia (ACM MM), 2020} \\
 	{\bf Poster: 27.9\%} \\
+	{\small [\href{https://arxiv.org/abs/2008.05892}{Paper}]} \\
 	Existing approaches require a computationally expensive verification or postprocessing step. Our LGNN employs a deep convolutional neural network (DCNN) for proposing line segments directly, with a graph neural network (GNN) module for reasoning their connectivities. LGNN achieves comparable performance and enables time-sensitive 3D applications. 
 \end{enumerate}  
 
@@ -267,10 +288,13 @@
 \section{Honors and Awards}
 \vspace{-0.25in}
 \begin{outerlist}
-\item First prize in Macrochip Cup Microcontroller Application Technology Competition \hfill 2017
+\item First prize in Macrochip Cup Microcontroller Application Technology Competition \hfill 2017 \\
+	\textit{Restaurant Wireless Management System}. Built a wireless table management system in which each table node --- a hand-soldered C51 microcontroller board with buttons, an OLED display, a WiFi module, and status LEDs --- shows messages for its table and reports whether it is occupied. A central terminal displays the occupancy of all tables and takes table reservations, supported by a companion tool written for debugging the communication data.
 \item First prize in \href{http://www.worldrobotconference.com/en/}{World Robot Contest Fighting Robot Competition}. \hfill 2017
-\item First prize in \href{https://www.nuedc-training.com.cn/}{National Undergraduate Electronics Design Contest (Shandong, China)} \hfill 2017
-\item First prize in \href{https://www.nuedc-training.com.cn/}{National Undergraduate Electronics Design Contest (Shandong, China)} \hfill 2018
+\item First prize in \href{https://www.nuedc-training.com.cn/}{National Undergraduate Electronics Design Contest (Shandong, China)} \hfill 2017 \\
+	\href{https://nuedc.org/problems/2017_I\%E9\%A2\%98_\%E5\%8F\%AF\%E8\%A7\%81\%E5\%85\%89\%E5\%AE\%A4\%E5\%86\%85\%E5\%AE\%9A\%E4\%BD\%8D\%E8\%A3\%85\%E7\%BD\%AE.pdf}{Problem I: Visible Light Indoor Positioning Device}. Built a visible light positioning system inside a self-constructed 80\,cm cube: three ceiling-mounted white LEDs act as both illumination and transmitters, and a compact photodetector on the floor plane recovers its own $(x, y)$ coordinates from the received light, locking the result on an LCD within 5\,s at 0.1\,cm display resolution and under 3\,cm absolute error anywhere on the plane. The same LEDs simultaneously carry data while illuminating normally --- keypad-entered digits and three independent audio channels, any one of which the receiver can select and play back without audible distortion --- with the LED driver running from a single +12\,V supply under 5\,W.
+\item First prize in \href{https://www.nuedc-training.com.cn/}{National Undergraduate Electronics Design Contest (Shandong, China)} \hfill 2018 \\
+	\href{https://www.nuedc-training.com.cn/index/news/details/new_id/56.html}{Problem D: Gesture Recognition Device}. Built a capacitive gesture recognition system on TI's FDC2214 sensing front end that plays rock-paper-scissors and finger-guessing: an LC oscillator array senses the hand-induced capacitance change over a conductive sensing plane, the device is trained on an arbitrary subject in under two minutes, and it then classifies each gesture within one second.
 \item Second prize in \href{http://edu.shandong.gov.cn/col/col12041/index.html}{The 4th Shandong College Students' Science and Innovation Contest} \hfill 2018
 \item National Scholarship Award, ShanghaiTech University	 \hfill 2021
 
@@ -281,7 +305,27 @@
 \label{sec:teaching_exp}
 \vspace{-0.25in}
 \begin{outerlist}
+	\item Robot World Models in Technical University of Munich: Lecturer \hfill 2026
+	\item 3D Machine Learning in Technical University of Munich: Lecturer \hfill 2024 - 2025
 	\item CS280 Deep Learning in ShanghaiTech University: Teaching Assistant \hfill Fall 2020
+\end{outerlist}
+
+%% ========= Coursework ============================
+\section{Undergraduate Coursework}
+\label{sec:coursework}
+\vspace{-0.25in}
+\begin{outerlist}
+	\item {\bf Control \& Electronics}: Principles of Automatic Control (94), Modern Control Theory (96), Electric Machinery and Drives (92), Digital Electronic Circuits (95), Computer Control Systems (92), Motion Control Systems (93).
+	\item {\bf Mathematics \& Physics}: Complex Analysis and Laplace Transforms (99), Probability and Statistics (93), Linear Algebra (91), Electromagnetic Fields (90).
+	\item {\small Grades are on a 100-point scale (Shandong University, B.S. in Automatic Control).}
+\end{outerlist}
+
+%% ========= Academic Services ============================
+\section{Academic Services}
+\label{sec:academic_services}
+\vspace{-0.25in}
+\begin{outerlist}
+	\item Conference Reviewer: CVPR (2023, 2024, 2025), ICCV (2023), ECCV (2024), NeurIPS (2024), 3DV (2025), SIGGRAPH Asia (2026).
 \end{outerlist}
 
 %% ========= Technical Skills ============================
@@ -289,20 +333,8 @@
 \label{sec:technical_ski}
 \vspace{-0.25in}
 \begin{outerlist}
-	\item Programming: Linux, Python, C/C++, Pytorch, , Assembly Language (ARM), Java, Opencv, Latex, Matlab, Qt.
-	\item Softwares: Blender, MeshLab, Illustrator, Keil
-	\item Hardwares: Circuit Design, ARM, STM32, STC, PCB. 
-\end{outerlist}
-
-%% ========= References ==============================
-\section{References}
-\label{sec:technical_ski}
-\vspace{-0.25in}
-\begin{outerlist}
-	\item \textbf{Prof. Jingyi Yu}, ShanghaiTech University, \href{mailto:yujingyi@shanghaitech.edu.cn}{yujingyi@shanghaitech.edu.cn}
-	\item \textbf{Prof. Hao Su}, UC San Diego, \href{mailto:haosu@eng.ucsd.edu}{haosu@eng.ucsd.edu}
-	\item \textbf{Prof. Xuming He}, ShanghaiTech University, \href{mailto:hexm@shanghaitech.edu.cn}{hexm@shanghaitech.edu.cn}
-	\item \textbf{Prof. Lan Xu}, ShanghaiTech University, \href{mailto:xulan1@shanghaitech.edu.cn}{xulan1@shanghaitech.edu.cn}
+	\item Softwares: Linux, Python, C/C++, Pytorch, Blender.
+	\item Hardwares: Circuit Design, ARM, STM32, STC, PCB, Assembly Language, Keil.
 \end{outerlist}
 
 %% ==============================================================
